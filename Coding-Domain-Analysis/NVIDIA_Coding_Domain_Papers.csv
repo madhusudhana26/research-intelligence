@@ -1,0 +1,33 @@
+﻿openalex_id,title,tier,theme,provider_asset,cited_by_count,note
+W7167571499,ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance,core,swe_agents,benchmark+data,14,First benchmark for sequential dependent bug fixes; 304 issues / 54 projects; data+code released
+W7160490507,From SWE-ZERO to SWE-HERO: Execution-free to Execution-based Fine-tuning for SWE Agents,core,swe_agents,dataset+model+method,9,Releases 300k execution-free + 13k execution-backed SWE trajectories (distilled from Qwen3-Coder-480B); open 32B agent hits 62.2% SWE-bench Verified
+W7165797321,SHERLOC: Structured Diagnostic Localization for Code Repair Agents,core,swe_agents,method,8,Training-free localization: 84.33% acc@1 SWE-Bench Lite; +5.95pp resolve rate when injected into repair agents
+W7160837719,SmellBench: Evaluating LLM Agents on Architectural Code Smell Repair,core,swe_agents,benchmark+data,6,First benchmark for architectural code-smell repair; 65 expert-validated smells on scikit-learn; code+data released
+W7223131817,LLM Agents as Feedback Tools for Software Architecture (SmellBench conf. version),core,swe_agents,benchmark+data,0,Conference version of SmellBench study
+W7225150835,Decentralized Multi-Agent Coordination and Communication in Shared Codebases (ParallACT),core,swe_agents,benchmark,1,ParallACT: first orchestrator-free multi-agent coding benchmark (complementary + contradictory tasks)
+W7168372324,Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models,core,coding_data,dataset+method,2,2.6B-token decontaminated corpus from 968 GitHub repos; +2.8-5.4pp SWE-bench gains across 7B-14B models
+W7162519481,Cast a Wider Net: Coordinated Pass@K Policy Optimization for Code Reasoning (CPPO),core,code_reasoning,method,1,Joint planner-solver RL for pass@K; gains on APPS/CodeContests/LiveCodeBench-v6
+W7168606840,Scaling Test-Time Compute to Achieve IOI Gold Medal with Open-Weight Models (GenCluster),core,code_reasoning,method+eval,0,"First open-weight IOI gold (IOI 2025, gpt-oss-120b); reproducible test-time compute framework"
+W7167619593,LLM-as-a-Verifier: A General-Purpose Verification Framework,core,verification,method,43,"Verification as scaling axis; SOTA Terminal-Bench V2 86.5%, SWE-Bench Verified 78.2%"
+W7166060389,The Red Queen Godel Machine: Co-Evolving Agents and Their Evaluators,core,self_improvement,method,28,Recursive self-improvement with co-evolved code-review evaluators; 82.1% on held-out DeepSWE tasks
+W7172433913,Scientific computing in the age of agentic AI: an exploratory field report,core,swe_agents,field-eval,0,8 case studies of coding agents on real scientific codebases (maintenance to full rewrites)
+W7156720107,The Last Human-Written Paper: Agent-Native Research Artifacts,core,agent_data_formats,protocol+data-format,31,Machine-executable research artifact protocol (executable code + specs + exploration graph + evidence)
+W7166581904,Agentic Hardware Design as Repository-Level Code Evolution (HORIZON),core,hardware_code,method,11,Hands-free agent loop evolves hardware repos in git worktrees; 100% completion on ChipBench/RTLLM/VerilogEval/CVDP
+W4415111128,PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification,core,hardware_code,model+method,17,First end-to-end open-source RTL verification agent (vs GPT-4o proprietary refs)
+W7165379175,How LLMs Fail and Generalize in RTL Coding for Hardware Design?,core,hardware_code,eval+taxonomy,0,"L1/L2/L3 RTL error taxonomy; shows frontier models plateau at 90.8% on VerilogEval; alignment teaches compiling, not RTL reasoning"
+W7162679790,GRPO with State Mutations: Improving LLM-Based Hardware Test Plan Generation,core,hardware_code,dataset+method,6,Curated tree-mutation training dataset; 7B model beats much larger models on golden RTL test pass rate
+W7162076881,Trace2Skill: Verifier-Guided Skill Evolution for Long-Context EDA Agents,core,hardware_code,method+artifact,3,Test-time skill evolution on CVDP; dense verifier feedback; artifact released (MLCAD 2026)
+W7170179707,Trace2Skill artifact snapshot (MLCAD 2026),core,hardware_code,artifact,0,Released artifact incl. optimizer + runtime + evidence
+W7202242210,CHORUS: Complementary Experts for High-Coverage Testbench Stimulus Generation,core,hardware_code,method+model,0,"4B consolidated expert: 88.0% Pass@1 on CVDP-ECov, +13.5pp over DeepSeek-R1 (671B)"
+W7165045910,AUTOGATE: Automated Clock Gating via Toggling-Aware LLM-based RTL Rewriting,core,hardware_code,method,1,First agentic framework for industry-grade RTL power optimization via LLM code rewriting
+W7165127871,FVRuleLearner: Op-Tree-Based Rules Learning for Formal Verification (NL-to-SVA),core,hardware_code,method,2,Structured reasoning for SystemVerilog Assertion generation; +31% functional correctness
+W7134940355,"Code, Not Canvas: Multi-Agent Layout Generation Beyond Vision Models",core,hardware_code,method,0,Reformulates chip layout generation as code generation (multi-agent Python -> GDSII)
+W7172417143,When AI Designs AI Hardware: Reliability Lessons from Accelerator Architectures,core,hardware_code,eval+position,0,Position paper: reliability missing from agentic RTL->GDS flows
+W7160540460,KEET: Explaining Performance of GPU Kernels Using LLM Agents,core,hardware_code,tool,3,LLM agents interpret Nsight Compute profiles; improves downstream LLM code optimization
+W7214347370,RAPID: Robot Agentic Programming from Demonstrations,adjacent,,,,coding-agent loop applied to robot programs
+W7204118055,PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration,adjacent,,,,code-as-policy for manipulation
+W7158010084,Recursive Multi-Agent Systems,adjacent,,,,multi-agent scaling; code generation among 9 eval benchmarks
+W7141535823,Polymath: Self-Improving Hierarchical Workflow,adjacent,,,,code-represented workflows; eval incl. coding
+W7213373087,Lightning Weave,adjacent,,,,distillation frontier incl. LiveCodeBench gains
+W7221187228,Autonomous Code Migration for Quantum Programming Languages,adjacent,,,,agents porting Qiskit->CUDA-Q
+W7163009274,PithTrain: Agent-Native MoE Training System (+ATE-Bench),adjacent,,,,frameworks built for coding-agent operability
